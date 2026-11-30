@@ -22,7 +22,7 @@
     "@opengeo/shared": "workspace:*",
     "@opengeo/page-model": "workspace:*",
     "cheerio": "^1.0.0",
-    "robots-parser": "^3.0.1"
+    "robots-parser": "^3.1.2"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
